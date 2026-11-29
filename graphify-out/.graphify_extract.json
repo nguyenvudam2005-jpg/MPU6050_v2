@@ -1,0 +1,413 @@
+{
+  "nodes": [
+    {
+      "id": "imu_test_c_imu_test",
+      "label": "imu_test.c",
+      "file_type": "code",
+      "source_file": "imu_test.c",
+      "source_location": "L1",
+      "_origin": "ast"
+    },
+    {
+      "id": "imu_test_mpu_write",
+      "label": "MPU_Write()",
+      "file_type": "code",
+      "source_file": "imu_test.c",
+      "source_location": "L53",
+      "_callable": true,
+      "_origin": "ast"
+    },
+    {
+      "id": "hal_statustypedef",
+      "label": "HAL_StatusTypeDef",
+      "file_type": "code",
+      "source_file": "",
+      "source_location": "",
+      "_origin": "ast"
+    },
+    {
+      "id": "imu_test_mpu_init",
+      "label": "MPU_Init()",
+      "file_type": "code",
+      "source_file": "imu_test.c",
+      "source_location": "L71",
+      "_callable": true,
+      "_origin": "ast"
+    },
+    {
+      "id": "imu_test_mpu_int16",
+      "label": "MPU_Int16()",
+      "file_type": "code",
+      "source_file": "imu_test.c",
+      "source_location": "L123",
+      "_callable": true,
+      "_origin": "ast"
+    },
+    {
+      "id": "imu_test_mpu_convert",
+      "label": "MPU_Convert()",
+      "file_type": "code",
+      "source_file": "imu_test.c",
+      "source_location": "L137",
+      "_callable": true,
+      "_origin": "ast"
+    },
+    {
+      "id": "imu_test_imu_angle_reset",
+      "label": "IMU_Angle_Reset()",
+      "file_type": "code",
+      "source_file": "imu_test.c",
+      "source_location": "L211",
+      "_callable": true,
+      "_origin": "ast"
+    },
+    {
+      "id": "imu_test_imu_angle_update",
+      "label": "IMU_Angle_Update()",
+      "file_type": "code",
+      "source_file": "imu_test.c",
+      "source_location": "L225",
+      "_callable": true,
+      "_origin": "ast"
+    },
+    {
+      "id": "imu_data_t",
+      "label": "IMU_Data_t",
+      "file_type": "code",
+      "source_file": "",
+      "source_location": "",
+      "_origin": "ast"
+    },
+    {
+      "id": "imu_test_hal_i2c_memrxcpltcallback",
+      "label": "HAL_I2C_MemRxCpltCallback()",
+      "file_type": "code",
+      "source_file": "imu_test.c",
+      "source_location": "L336",
+      "_callable": true,
+      "_origin": "ast"
+    },
+    {
+      "id": "i2c_handletypedef",
+      "label": "I2C_HandleTypeDef",
+      "file_type": "code",
+      "source_file": "",
+      "source_location": "",
+      "_origin": "ast"
+    },
+    {
+      "id": "imu_test_hal_i2c_errorcallback",
+      "label": "HAL_I2C_ErrorCallback()",
+      "file_type": "code",
+      "source_file": "imu_test.c",
+      "source_location": "L349",
+      "_callable": true,
+      "_origin": "ast"
+    },
+    {
+      "id": "imu_test_imu_test_run",
+      "label": "IMU_Test_Run()",
+      "file_type": "code",
+      "source_file": "imu_test.c",
+      "source_location": "L363",
+      "_callable": true,
+      "_origin": "ast"
+    },
+    {
+      "id": "imu_test_h_imu_test",
+      "label": "imu_test.h",
+      "file_type": "code",
+      "source_file": "imu_test.h",
+      "source_location": "L1",
+      "_origin": "ast"
+    }
+  ],
+  "edges": [
+    {
+      "source": "imu_test_c_imu_test",
+      "target": "imu_test_h_imu_test",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "imu_test.c",
+      "source_location": "L2",
+      "weight": 1.0,
+      "_cpp_include_proof": true,
+      "_origin": "ast"
+    },
+    {
+      "source": "imu_test_c_imu_test",
+      "target": "math",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "imu_test.c",
+      "source_location": "L3",
+      "weight": 1.0,
+      "metadata": {
+        "raw_include": "math.h",
+        "include_kind": "angle"
+      },
+      "_origin": "ast"
+    },
+    {
+      "source": "imu_test_c_imu_test",
+      "target": "stddef",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "imu_test.c",
+      "source_location": "L4",
+      "weight": 1.0,
+      "metadata": {
+        "raw_include": "stddef.h",
+        "include_kind": "angle"
+      },
+      "_origin": "ast"
+    },
+    {
+      "source": "imu_test_c_imu_test",
+      "target": "imu_test_mpu_write",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "imu_test.c",
+      "source_location": "L53",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "imu_test_mpu_write",
+      "target": "hal_statustypedef",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "source_file": "imu_test.c",
+      "source_location": "L53",
+      "weight": 1.0,
+      "context": "return_type",
+      "_origin": "ast"
+    },
+    {
+      "source": "imu_test_c_imu_test",
+      "target": "imu_test_mpu_init",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "imu_test.c",
+      "source_location": "L71",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "imu_test_mpu_init",
+      "target": "hal_statustypedef",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "source_file": "imu_test.c",
+      "source_location": "L71",
+      "weight": 1.0,
+      "context": "return_type",
+      "_origin": "ast"
+    },
+    {
+      "source": "imu_test_c_imu_test",
+      "target": "imu_test_mpu_int16",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "imu_test.c",
+      "source_location": "L123",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "imu_test_c_imu_test",
+      "target": "imu_test_mpu_convert",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "imu_test.c",
+      "source_location": "L137",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "imu_test_c_imu_test",
+      "target": "imu_test_imu_angle_reset",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "imu_test.c",
+      "source_location": "L211",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "imu_test_c_imu_test",
+      "target": "imu_test_imu_angle_update",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "imu_test.c",
+      "source_location": "L225",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "imu_test_imu_angle_update",
+      "target": "imu_data_t",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "source_file": "imu_test.c",
+      "source_location": "L225",
+      "weight": 1.0,
+      "context": "parameter_type",
+      "_origin": "ast"
+    },
+    {
+      "source": "imu_test_c_imu_test",
+      "target": "imu_test_hal_i2c_memrxcpltcallback",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "imu_test.c",
+      "source_location": "L336",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "imu_test_hal_i2c_memrxcpltcallback",
+      "target": "i2c_handletypedef",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "source_file": "imu_test.c",
+      "source_location": "L336",
+      "weight": 1.0,
+      "context": "parameter_type",
+      "_origin": "ast"
+    },
+    {
+      "source": "imu_test_c_imu_test",
+      "target": "imu_test_hal_i2c_errorcallback",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "imu_test.c",
+      "source_location": "L349",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "imu_test_hal_i2c_errorcallback",
+      "target": "i2c_handletypedef",
+      "relation": "references",
+      "confidence": "EXTRACTED",
+      "source_file": "imu_test.c",
+      "source_location": "L349",
+      "weight": 1.0,
+      "context": "parameter_type",
+      "_origin": "ast"
+    },
+    {
+      "source": "imu_test_c_imu_test",
+      "target": "imu_test_imu_test_run",
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "imu_test.c",
+      "source_location": "L363",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "imu_test_mpu_init",
+      "target": "imu_test_mpu_write",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "imu_test.c",
+      "source_location": "L96",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "imu_test_mpu_convert",
+      "target": "imu_test_mpu_int16",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "imu_test.c",
+      "source_location": "L145",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "imu_test_imu_test_run",
+      "target": "imu_test_mpu_init",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "imu_test.c",
+      "source_location": "L386",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "imu_test_imu_test_run",
+      "target": "imu_test_imu_angle_reset",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "imu_test.c",
+      "source_location": "L397",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "imu_test_imu_test_run",
+      "target": "imu_test_mpu_convert",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "imu_test.c",
+      "source_location": "L437",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "imu_test_imu_test_run",
+      "target": "imu_test_imu_angle_update",
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "imu_test.c",
+      "source_location": "L469",
+      "weight": 1.0,
+      "_origin": "ast"
+    },
+    {
+      "source": "imu_test_h_imu_test",
+      "target": "main",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "imu_test.h",
+      "source_location": "L5",
+      "weight": 1.0,
+      "metadata": {
+        "raw_include": "main.h",
+        "include_kind": "quoted"
+      },
+      "_origin": "ast"
+    },
+    {
+      "source": "imu_test_h_imu_test",
+      "target": "cmsis_os2",
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "imu_test.h",
+      "source_location": "L6",
+      "weight": 1.0,
+      "metadata": {
+        "raw_include": "cmsis_os2.h",
+        "include_kind": "quoted"
+      },
+      "_origin": "ast"
+    }
+  ],
+  "hyperedges": [],
+  "input_tokens": 0,
+  "output_tokens": 0
+}

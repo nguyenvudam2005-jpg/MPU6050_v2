@@ -1,0 +1,127 @@
+{
+  "communities": {
+    "0": [
+      "imu_test_c_imu_test",
+      "imu_test_mpu_convert",
+      "imu_test_mpu_int16",
+      "math",
+      "stddef"
+    ],
+    "1": [
+      "imu_data_t",
+      "imu_test_imu_angle_reset",
+      "imu_test_imu_angle_update",
+      "imu_test_imu_test_run"
+    ],
+    "2": [
+      "cmsis_os2",
+      "imu_test_h_imu_test",
+      "main"
+    ],
+    "3": [
+      "hal_statustypedef",
+      "imu_test_mpu_init",
+      "imu_test_mpu_write"
+    ],
+    "4": [
+      "i2c_handletypedef",
+      "imu_test_hal_i2c_errorcallback",
+      "imu_test_hal_i2c_memrxcpltcallback"
+    ]
+  },
+  "cohesion": {
+    "0": 0.5,
+    "1": 0.5,
+    "2": 0.6666666666666666,
+    "3": 1.0,
+    "4": 0.6666666666666666
+  },
+  "gods": [
+    {
+      "id": "imu_test_imu_test_run",
+      "label": "IMU_Test_Run()",
+      "degree": 5
+    },
+    {
+      "id": "imu_test_mpu_init",
+      "label": "MPU_Init()",
+      "degree": 4
+    },
+    {
+      "id": "imu_test_mpu_write",
+      "label": "MPU_Write()",
+      "degree": 3
+    },
+    {
+      "id": "imu_test_mpu_convert",
+      "label": "MPU_Convert()",
+      "degree": 3
+    },
+    {
+      "id": "imu_test_imu_angle_update",
+      "label": "IMU_Angle_Update()",
+      "degree": 3
+    },
+    {
+      "id": "imu_test_mpu_int16",
+      "label": "MPU_Int16()",
+      "degree": 2
+    },
+    {
+      "id": "imu_test_imu_angle_reset",
+      "label": "IMU_Angle_Reset()",
+      "degree": 2
+    },
+    {
+      "id": "imu_test_hal_i2c_memrxcpltcallback",
+      "label": "HAL_I2C_MemRxCpltCallback()",
+      "degree": 2
+    },
+    {
+      "id": "imu_test_hal_i2c_errorcallback",
+      "label": "HAL_I2C_ErrorCallback()",
+      "degree": 2
+    }
+  ],
+  "surprises": [
+    {
+      "source": "IMU_Test_Run()",
+      "target": "MPU_Init()",
+      "source_files": [
+        "imu_test.c",
+        "imu_test.c"
+      ],
+      "confidence": "EXTRACTED",
+      "relation": "calls",
+      "note": "Bridges community 3 → community 1"
+    },
+    {
+      "source": "IMU_Test_Run()",
+      "target": "MPU_Convert()",
+      "source_files": [
+        "imu_test.c",
+        "imu_test.c"
+      ],
+      "confidence": "EXTRACTED",
+      "relation": "calls",
+      "note": "Bridges community 0 → community 1"
+    }
+  ],
+  "questions": [
+    {
+      "type": "bridge_node",
+      "question": "Why does `IMU_Angle_Update()` connect `Community 1` to `Community 0`?",
+      "why": "High betweenness centrality (0.118) - this node is a cross-community bridge."
+    },
+    {
+      "type": "bridge_node",
+      "question": "Why does `MPU_Init()` connect `Community 3` to `Community 0`, `Community 1`?",
+      "why": "High betweenness centrality (0.067) - this node is a cross-community bridge."
+    },
+    {
+      "type": "bridge_node",
+      "question": "Why does `HAL_I2C_MemRxCpltCallback()` connect `Community 4` to `Community 0`?",
+      "why": "High betweenness centrality (0.055) - this node is a cross-community bridge."
+    }
+  ]
+}
